@@ -185,6 +185,7 @@ Solutions are automatically synced from LeetCode:
 | [2914-minimum-number-of-changes-to-make-binary-string-beautiful](https://github.com/Piyush467/LeetCode-Solutions/tree/main/Medium/2914-minimum-number-of-changes-to-make-binary-string-beautiful/) | Medium |
 | [3720-lexicographically-smallest-permutation-greater-than-target](https://github.com/Piyush467/LeetCode-Solutions/tree/main/Medium/3720-lexicographically-smallest-permutation-greater-than-target/) | Medium |
 | [3734-lexicographically-smallest-palindromic-permutation-greater-than-target](https://github.com/Piyush467/LeetCode-Solutions/tree/main/Hard/3734-lexicographically-smallest-palindromic-permutation-greater-than-target/) | Hard |
+| [3884-first-matching-character-from-both-ends](https://github.com/Piyush467/LeetCode-Solutions/tree/main/Easy/3884-first-matching-character-from-both-ends/) | Easy |
 ## Greedy
 | Problem Name | Difficulty |
 | ------- | ------- |
@@ -208,6 +209,7 @@ Solutions are automatically synced from LeetCode:
 | ------- | ------- |
 | [2911-minimum-changes-to-make-k-semi-palindromes](https://github.com/Piyush467/LeetCode-Solutions/tree/main/Hard/2911-minimum-changes-to-make-k-semi-palindromes/) | Hard |
 | [3734-lexicographically-smallest-palindromic-permutation-greater-than-target](https://github.com/Piyush467/LeetCode-Solutions/tree/main/Hard/3734-lexicographically-smallest-palindromic-permutation-greater-than-target/) | Hard |
+| [3884-first-matching-character-from-both-ends](https://github.com/Piyush467/LeetCode-Solutions/tree/main/Easy/3884-first-matching-character-from-both-ends/) | Easy |
 ## Array
 | Problem Name | Difficulty |
 | ------- | ------- |
