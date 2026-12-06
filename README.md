@@ -124,6 +124,7 @@ Solutions are automatically synced from LeetCode:
 | [0662-maximum-width-of-binary-tree](https://github.com/Piyush467/LeetCode-Solutions/tree/main/Medium/0662-maximum-width-of-binary-tree/) | Medium |
 | [0863-all-nodes-distance-k-in-binary-tree](https://github.com/Piyush467/LeetCode-Solutions/tree/main/Medium/0863-all-nodes-distance-k-in-binary-tree/) | Medium |
 | [0987-vertical-order-traversal-of-a-binary-tree](https://github.com/Piyush467/LeetCode-Solutions/tree/main/Hard/0987-vertical-order-traversal-of-a-binary-tree/) | Hard |
+| [2097-valid-arrangement-of-pairs](https://github.com/Piyush467/LeetCode-Solutions/tree/main/Hard/2097-valid-arrangement-of-pairs/) | Hard |
 | [2265-count-nodes-equal-to-average-of-subtree](https://github.com/Piyush467/LeetCode-Solutions/tree/main/Medium/2265-count-nodes-equal-to-average-of-subtree/) | Medium |
 | [2385-amount-of-time-for-binary-tree-to-be-infected](https://github.com/Piyush467/LeetCode-Solutions/tree/main/Medium/2385-amount-of-time-for-binary-tree-to-be-infected/) | Medium |
 ## Breadth-First Search
@@ -219,6 +220,7 @@ Solutions are automatically synced from LeetCode:
 | [1524-number-of-sub-arrays-with-odd-sum](https://github.com/Piyush467/LeetCode-Solutions/tree/main/Medium/1524-number-of-sub-arrays-with-odd-sum/) | Medium |
 | [1807-evaluate-the-bracket-pairs-of-a-string](https://github.com/Piyush467/LeetCode-Solutions/tree/main/Medium/1807-evaluate-the-bracket-pairs-of-a-string/) | Medium |
 | [2091-removing-minimum-and-maximum-from-array](https://github.com/Piyush467/LeetCode-Solutions/tree/main/Medium/2091-removing-minimum-and-maximum-from-array/) | Medium |
+| [2097-valid-arrangement-of-pairs](https://github.com/Piyush467/LeetCode-Solutions/tree/main/Hard/2097-valid-arrangement-of-pairs/) | Hard |
 | [2267-check-if-there-is-a-valid-parentheses-string-path](https://github.com/Piyush467/LeetCode-Solutions/tree/main/Hard/2267-check-if-there-is-a-valid-parentheses-string-path/) | Hard |
 | [2333-minimum-sum-of-squared-difference](https://github.com/Piyush467/LeetCode-Solutions/tree/main/Medium/2333-minimum-sum-of-squared-difference/) | Medium |
 | [2897-apply-operations-on-array-to-maximize-sum-of-squares](https://github.com/Piyush467/LeetCode-Solutions/tree/main/Hard/2897-apply-operations-on-array-to-maximize-sum-of-squares/) | Hard |
@@ -392,4 +394,20 @@ Solutions are automatically synced from LeetCode:
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [3420-count-non-decreasing-subarrays-after-k-operations](https://github.com/Piyush467/LeetCode-Solutions/tree/main/Hard/3420-count-non-decreasing-subarrays-after-k-operations/) | Hard |
+## Graph Theory
+| Problem Name | Difficulty |
+| ------- | ------- |
+| [2097-valid-arrangement-of-pairs](https://github.com/Piyush467/LeetCode-Solutions/tree/main/Hard/2097-valid-arrangement-of-pairs/) | Hard |
+## Eulerian Circuit
+| Problem Name | Difficulty |
+| ------- | ------- |
+| [2097-valid-arrangement-of-pairs](https://github.com/Piyush467/LeetCode-Solutions/tree/main/Hard/2097-valid-arrangement-of-pairs/) | Hard |
+## Eulerian Path
+| Problem Name | Difficulty |
+| ------- | ------- |
+| [2097-valid-arrangement-of-pairs](https://github.com/Piyush467/LeetCode-Solutions/tree/main/Hard/2097-valid-arrangement-of-pairs/) | Hard |
+## Semi-Eulerian Graph
+| Problem Name | Difficulty |
+| ------- | ------- |
+| [2097-valid-arrangement-of-pairs](https://github.com/Piyush467/LeetCode-Solutions/tree/main/Hard/2097-valid-arrangement-of-pairs/) | Hard |
 <!---LeetCode Topics End-->
