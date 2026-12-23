@@ -84,6 +84,7 @@ Solutions are automatically synced from LeetCode:
 | [0863-all-nodes-distance-k-in-binary-tree](https://github.com/Piyush467/LeetCode-Solutions/tree/main/Medium/0863-all-nodes-distance-k-in-binary-tree/) | Medium |
 | [0987-vertical-order-traversal-of-a-binary-tree](https://github.com/Piyush467/LeetCode-Solutions/tree/main/Hard/0987-vertical-order-traversal-of-a-binary-tree/) | Hard |
 | [1807-evaluate-the-bracket-pairs-of-a-string](https://github.com/Piyush467/LeetCode-Solutions/tree/main/Medium/1807-evaluate-the-bracket-pairs-of-a-string/) | Medium |
+| [2262-total-appeal-of-a-string](https://github.com/Piyush467/LeetCode-Solutions/tree/main/Hard/2262-total-appeal-of-a-string/) | Hard |
 | [2301-match-substring-after-replacement](https://github.com/Piyush467/LeetCode-Solutions/tree/main/Hard/2301-match-substring-after-replacement/) | Hard |
 | [2385-amount-of-time-for-binary-tree-to-be-infected](https://github.com/Piyush467/LeetCode-Solutions/tree/main/Medium/2385-amount-of-time-for-binary-tree-to-be-infected/) | Medium |
 | [2897-apply-operations-on-array-to-maximize-sum-of-squares](https://github.com/Piyush467/LeetCode-Solutions/tree/main/Hard/2897-apply-operations-on-array-to-maximize-sum-of-squares/) | Hard |
@@ -184,6 +185,7 @@ Solutions are automatically synced from LeetCode:
 | [1807-evaluate-the-bracket-pairs-of-a-string](https://github.com/Piyush467/LeetCode-Solutions/tree/main/Medium/1807-evaluate-the-bracket-pairs-of-a-string/) | Medium |
 | [2086-minimum-number-of-food-buckets-to-feed-the-hamsters](https://github.com/Piyush467/LeetCode-Solutions/tree/main/Medium/2086-minimum-number-of-food-buckets-to-feed-the-hamsters/) | Medium |
 | [2243-calculate-digit-sum-of-a-string](https://github.com/Piyush467/LeetCode-Solutions/tree/main/Easy/2243-calculate-digit-sum-of-a-string/) | Easy |
+| [2262-total-appeal-of-a-string](https://github.com/Piyush467/LeetCode-Solutions/tree/main/Hard/2262-total-appeal-of-a-string/) | Hard |
 | [2301-match-substring-after-replacement](https://github.com/Piyush467/LeetCode-Solutions/tree/main/Hard/2301-match-substring-after-replacement/) | Hard |
 | [2911-minimum-changes-to-make-k-semi-palindromes](https://github.com/Piyush467/LeetCode-Solutions/tree/main/Hard/2911-minimum-changes-to-make-k-semi-palindromes/) | Hard |
 | [2914-minimum-number-of-changes-to-make-binary-string-beautiful](https://github.com/Piyush467/LeetCode-Solutions/tree/main/Medium/2914-minimum-number-of-changes-to-make-binary-string-beautiful/) | Medium |
@@ -324,6 +326,7 @@ Solutions are automatically synced from LeetCode:
 | [0940-distinct-subsequences-ii](https://github.com/Piyush467/LeetCode-Solutions/tree/main/Hard/0940-distinct-subsequences-ii/) | Hard |
 | [1524-number-of-sub-arrays-with-odd-sum](https://github.com/Piyush467/LeetCode-Solutions/tree/main/Medium/1524-number-of-sub-arrays-with-odd-sum/) | Medium |
 | [2086-minimum-number-of-food-buckets-to-feed-the-hamsters](https://github.com/Piyush467/LeetCode-Solutions/tree/main/Medium/2086-minimum-number-of-food-buckets-to-feed-the-hamsters/) | Medium |
+| [2262-total-appeal-of-a-string](https://github.com/Piyush467/LeetCode-Solutions/tree/main/Hard/2262-total-appeal-of-a-string/) | Hard |
 | [2267-check-if-there-is-a-valid-parentheses-string-path](https://github.com/Piyush467/LeetCode-Solutions/tree/main/Hard/2267-check-if-there-is-a-valid-parentheses-string-path/) | Hard |
 | [2911-minimum-changes-to-make-k-semi-palindromes](https://github.com/Piyush467/LeetCode-Solutions/tree/main/Hard/2911-minimum-changes-to-make-k-semi-palindromes/) | Hard |
 | [3041-maximize-consecutive-elements-in-an-array-after-modification](https://github.com/Piyush467/LeetCode-Solutions/tree/main/Hard/3041-maximize-consecutive-elements-in-an-array-after-modification/) | Hard |
