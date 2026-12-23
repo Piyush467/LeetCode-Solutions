@@ -1,23 +1,24 @@
 class Solution {
     public int minSumOfLengths(int[] arr, int target) {
-         HashMap<Integer,Integer> hmap=new HashMap<>();
-        int sum=0,lsize=Integer.MAX_VALUE,result=Integer.MAX_VALUE;
-        hmap.put(0,-1);
-        for(int i=0;i<arr.length;i++){
-            sum+=arr[i];
-            hmap.put(sum,i); // stores key as sum upto index i, and value as i.
-        }
-        sum=0;
-        for(int i=0;i<arr.length;i++){
-            sum+=arr[i];
-            if(hmap.get(sum-target)!=null){
-                lsize=Math.min(lsize,i-hmap.get(sum-target));      // stores minimum length of sub-array ending with index<= i with sum target. This ensures non- overlapping property.
+        int n = arr.length;
+        int[] minLen = new int[n + 1];
+        Arrays.fill(minLen, n + 1);
+
+        int curSum = 0;
+        int left = 0;
+        int result = n + 1;
+        for (int right = 0; right < n; right++) {
+            curSum += arr[right];
+            while (curSum > target) {
+                curSum -= arr[left++];
             }
-			//hmap.get(sum+target) searches for any sub-array starting with index i+1 with sum target.
-            if(hmap.get(sum+target)!=null&&lsize<Integer.MAX_VALUE){
-                result=Math.min(result,hmap.get(sum+target)-i+lsize); // updates the result only if both left and right sub-array exists.
+            minLen[right + 1] = minLen[right];
+            if (curSum == target) {
+                int curLen = right - left + 1;
+                minLen[right + 1] = Math.min(minLen[right], curLen);
+                result = Math.min(result, minLen[left] + curLen);
             }
         }
-        return result==Integer.MAX_VALUE?-1:result;
+        return result == n + 1 ? -1 : result;
     }
 }
