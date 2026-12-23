@@ -224,6 +224,7 @@ Solutions are automatically synced from LeetCode:
 | [0105-construct-binary-tree-from-preorder-and-inorder-traversal](https://github.com/Piyush467/LeetCode-Solutions/tree/main/Medium/0105-construct-binary-tree-from-preorder-and-inorder-traversal/) | Medium |
 | [0106-construct-binary-tree-from-inorder-and-postorder-traversal](https://github.com/Piyush467/LeetCode-Solutions/tree/main/Medium/0106-construct-binary-tree-from-inorder-and-postorder-traversal/) | Medium |
 | [0835-image-overlap](https://github.com/Piyush467/LeetCode-Solutions/tree/main/Medium/0835-image-overlap/) | Medium |
+| [1352-product-of-the-last-k-numbers](https://github.com/Piyush467/LeetCode-Solutions/tree/main/Medium/1352-product-of-the-last-k-numbers/) | Medium |
 | [1477-find-two-non-overlapping-sub-arrays-each-with-target-sum](https://github.com/Piyush467/LeetCode-Solutions/tree/main/Medium/1477-find-two-non-overlapping-sub-arrays-each-with-target-sum/) | Medium |
 | [1524-number-of-sub-arrays-with-odd-sum](https://github.com/Piyush467/LeetCode-Solutions/tree/main/Medium/1524-number-of-sub-arrays-with-odd-sum/) | Medium |
 | [1807-evaluate-the-bracket-pairs-of-a-string](https://github.com/Piyush467/LeetCode-Solutions/tree/main/Medium/1807-evaluate-the-bracket-pairs-of-a-string/) | Medium |
@@ -273,6 +274,7 @@ Solutions are automatically synced from LeetCode:
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [0836-rectangle-overlap](https://github.com/Piyush467/LeetCode-Solutions/tree/main/Easy/0836-rectangle-overlap/) | Easy |
+| [1352-product-of-the-last-k-numbers](https://github.com/Piyush467/LeetCode-Solutions/tree/main/Medium/1352-product-of-the-last-k-numbers/) | Medium |
 | [1524-number-of-sub-arrays-with-odd-sum](https://github.com/Piyush467/LeetCode-Solutions/tree/main/Medium/1524-number-of-sub-arrays-with-odd-sum/) | Medium |
 | [3525-find-x-value-of-array-ii](https://github.com/Piyush467/LeetCode-Solutions/tree/main/Hard/3525-find-x-value-of-array-ii/) | Hard |
 | [3870-count-commas-in-range](https://github.com/Piyush467/LeetCode-Solutions/tree/main/Easy/3870-count-commas-in-range/) | Easy |
@@ -296,6 +298,7 @@ Solutions are automatically synced from LeetCode:
 ## Prefix Sum
 | Problem Name | Difficulty |
 | ------- | ------- |
+| [1352-product-of-the-last-k-numbers](https://github.com/Piyush467/LeetCode-Solutions/tree/main/Medium/1352-product-of-the-last-k-numbers/) | Medium |
 | [1524-number-of-sub-arrays-with-odd-sum](https://github.com/Piyush467/LeetCode-Solutions/tree/main/Medium/1524-number-of-sub-arrays-with-odd-sum/) | Medium |
 | [2256-minimum-average-difference](https://github.com/Piyush467/LeetCode-Solutions/tree/main/Medium/2256-minimum-average-difference/) | Medium |
 | [3225-maximum-score-from-grid-operations](https://github.com/Piyush467/LeetCode-Solutions/tree/main/Hard/3225-maximum-score-from-grid-operations/) | Hard |
@@ -341,6 +344,7 @@ Solutions are automatically synced from LeetCode:
 | ------- | ------- |
 | [0173-binary-search-tree-iterator](https://github.com/Piyush467/LeetCode-Solutions/tree/main/Medium/0173-binary-search-tree-iterator/) | Medium |
 | [0297-serialize-and-deserialize-binary-tree](https://github.com/Piyush467/LeetCode-Solutions/tree/main/Hard/0297-serialize-and-deserialize-binary-tree/) | Hard |
+| [1352-product-of-the-last-k-numbers](https://github.com/Piyush467/LeetCode-Solutions/tree/main/Medium/1352-product-of-the-last-k-numbers/) | Medium |
 ## Recursion
 | Problem Name | Difficulty |
 | ------- | ------- |
@@ -430,4 +434,8 @@ Solutions are automatically synced from LeetCode:
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [2301-match-substring-after-replacement](https://github.com/Piyush467/LeetCode-Solutions/tree/main/Hard/2301-match-substring-after-replacement/) | Hard |
+## Data Stream
+| Problem Name | Difficulty |
+| ------- | ------- |
+| [1352-product-of-the-last-k-numbers](https://github.com/Piyush467/LeetCode-Solutions/tree/main/Medium/1352-product-of-the-last-k-numbers/) | Medium |
 <!---LeetCode Topics End-->
