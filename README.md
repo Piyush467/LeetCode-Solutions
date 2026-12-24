@@ -273,6 +273,7 @@ Solutions are automatically synced from LeetCode:
 ## Math
 | Problem Name | Difficulty |
 | ------- | ------- |
+| [0319-bulb-switcher](https://github.com/Piyush467/LeetCode-Solutions/tree/main/Medium/0319-bulb-switcher/) | Medium |
 | [0836-rectangle-overlap](https://github.com/Piyush467/LeetCode-Solutions/tree/main/Easy/0836-rectangle-overlap/) | Easy |
 | [1352-product-of-the-last-k-numbers](https://github.com/Piyush467/LeetCode-Solutions/tree/main/Medium/1352-product-of-the-last-k-numbers/) | Medium |
 | [1524-number-of-sub-arrays-with-odd-sum](https://github.com/Piyush467/LeetCode-Solutions/tree/main/Medium/1524-number-of-sub-arrays-with-odd-sum/) | Medium |
@@ -438,4 +439,8 @@ Solutions are automatically synced from LeetCode:
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [1352-product-of-the-last-k-numbers](https://github.com/Piyush467/LeetCode-Solutions/tree/main/Medium/1352-product-of-the-last-k-numbers/) | Medium |
+## Brainteaser
+| Problem Name | Difficulty |
+| ------- | ------- |
+| [0319-bulb-switcher](https://github.com/Piyush467/LeetCode-Solutions/tree/main/Medium/0319-bulb-switcher/) | Medium |
 <!---LeetCode Topics End-->
