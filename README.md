@@ -186,6 +186,7 @@ Solutions are automatically synced from LeetCode:
 | [1541-minimum-insertions-to-balance-a-parentheses-string](https://github.com/Piyush467/LeetCode-Solutions/tree/main/Medium/1541-minimum-insertions-to-balance-a-parentheses-string/) | Medium |
 | [1614-maximum-nesting-depth-of-the-parentheses](https://github.com/Piyush467/LeetCode-Solutions/tree/main/Easy/1614-maximum-nesting-depth-of-the-parentheses/) | Easy |
 | [1807-evaluate-the-bracket-pairs-of-a-string](https://github.com/Piyush467/LeetCode-Solutions/tree/main/Medium/1807-evaluate-the-bracket-pairs-of-a-string/) | Medium |
+| [1961-check-if-string-is-a-prefix-of-array](https://github.com/Piyush467/LeetCode-Solutions/tree/main/Easy/1961-check-if-string-is-a-prefix-of-array/) | Easy |
 | [2086-minimum-number-of-food-buckets-to-feed-the-hamsters](https://github.com/Piyush467/LeetCode-Solutions/tree/main/Medium/2086-minimum-number-of-food-buckets-to-feed-the-hamsters/) | Medium |
 | [2243-calculate-digit-sum-of-a-string](https://github.com/Piyush467/LeetCode-Solutions/tree/main/Easy/2243-calculate-digit-sum-of-a-string/) | Easy |
 | [2262-total-appeal-of-a-string](https://github.com/Piyush467/LeetCode-Solutions/tree/main/Hard/2262-total-appeal-of-a-string/) | Hard |
@@ -217,6 +218,7 @@ Solutions are automatically synced from LeetCode:
 ## Two Pointers
 | Problem Name | Difficulty |
 | ------- | ------- |
+| [1961-check-if-string-is-a-prefix-of-array](https://github.com/Piyush467/LeetCode-Solutions/tree/main/Easy/1961-check-if-string-is-a-prefix-of-array/) | Easy |
 | [2911-minimum-changes-to-make-k-semi-palindromes](https://github.com/Piyush467/LeetCode-Solutions/tree/main/Hard/2911-minimum-changes-to-make-k-semi-palindromes/) | Hard |
 | [3734-lexicographically-smallest-palindromic-permutation-greater-than-target](https://github.com/Piyush467/LeetCode-Solutions/tree/main/Hard/3734-lexicographically-smallest-palindromic-permutation-greater-than-target/) | Hard |
 | [3884-first-matching-character-from-both-ends](https://github.com/Piyush467/LeetCode-Solutions/tree/main/Easy/3884-first-matching-character-from-both-ends/) | Easy |
@@ -230,6 +232,7 @@ Solutions are automatically synced from LeetCode:
 | [1477-find-two-non-overlapping-sub-arrays-each-with-target-sum](https://github.com/Piyush467/LeetCode-Solutions/tree/main/Medium/1477-find-two-non-overlapping-sub-arrays-each-with-target-sum/) | Medium |
 | [1524-number-of-sub-arrays-with-odd-sum](https://github.com/Piyush467/LeetCode-Solutions/tree/main/Medium/1524-number-of-sub-arrays-with-odd-sum/) | Medium |
 | [1807-evaluate-the-bracket-pairs-of-a-string](https://github.com/Piyush467/LeetCode-Solutions/tree/main/Medium/1807-evaluate-the-bracket-pairs-of-a-string/) | Medium |
+| [1961-check-if-string-is-a-prefix-of-array](https://github.com/Piyush467/LeetCode-Solutions/tree/main/Easy/1961-check-if-string-is-a-prefix-of-array/) | Easy |
 | [2091-removing-minimum-and-maximum-from-array](https://github.com/Piyush467/LeetCode-Solutions/tree/main/Medium/2091-removing-minimum-and-maximum-from-array/) | Medium |
 | [2097-valid-arrangement-of-pairs](https://github.com/Piyush467/LeetCode-Solutions/tree/main/Hard/2097-valid-arrangement-of-pairs/) | Hard |
 | [2256-minimum-average-difference](https://github.com/Piyush467/LeetCode-Solutions/tree/main/Medium/2256-minimum-average-difference/) | Medium |
